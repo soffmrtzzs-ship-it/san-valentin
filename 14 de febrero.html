@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>¿Quieres ser mi San Valentín?</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family: 'serif;', cursive;
+    background: linear-gradient(135deg,#ffd6e8,#d6f0ff,#ffe6f7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+.card{
+    background:lightpink;
+    padding:180px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+    width:380px;
+   
+}
+
+h1{
+    color:#F5276C;
+}
+
+p{
+    color:#F5276C;
+    font-size:25px;
+}
+
+button{
+    padding:20px 25px;
+    margin:10px;
+    border:none;
+    border-radius:30px;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.yes{
+    background:#ff3385;
+    color:white;
+}
+
+.yes:hover{
+    background:#ff3385;
+    transform:scale(1.1);
+}
+
+.no{
+    background:#F5276C;
+    position:relative; 
+}
+
+
+}
+
+.heart{
+    font-size:25px;
+    color: white; font: serif;
+
+@keyframes latido{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.3);}
+    100%{transform:scale(1);}
+}
+
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <img src="minion.jpg" alt="Imagen de San Valentín" style="width:300px; border-radius:0px; margin-bottom:20px;">
+
+    <div class="heart">Para: chitofei el amor de mi vida</div>
+    <h1>¿Quieres ser myy Valentine's?</h1>
+    <p>T voy a dar bechitos, abrazos y consentirte todo el dia 💕</p>
+    <button class="yes" onclick="aceptar()">CHIIIII 💘</button>
+    <button class="no"onmouseover="mover(this)">Nou fea
+
+
+
+
+    </button>
+
+
+
+</div>
+
+<!-- Música romántica -->
+<audio id="musica" autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mp3">
+</audio>
+
+<script>
+function aceptar(){
+    document.body.innerHTML = `
+    <div style="display:flex;justify-content:center;align-items:center;height:100vh;
+    background:linear-gradient(135deg,#ff99cc,#ffccff);flex-direction:column;">
+        <h1 style="color:white;font-size:80px;"> TE AMO PRECIOSOOOOO LINDO HERMOSOTEEEEEEEEEEE</h1>
+        <div style="font-size:80px;animation:latido 1s infinite;">☀️🤍</div>
+    </div>`;
+}
+
+function mover(boton){
+    boton.style.position="absolute";
+    boton.style.top=Math.random()*80+"%";
+    boton.style.left=Math.random()*80+"%";
+}
+</script>
+
+
+
+</body>
+</html>
